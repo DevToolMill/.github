@@ -6,10 +6,10 @@
 
 ## Our first tool
 
-### Migration Checker
+### [Migration Checker](https://github.com/DevToolMill/migration-checker)
 
 Two branches add the same column. One expects text, the other an integer. Both pass review on their own. What happens when they merge?
 
-Migration Checker compares PostgreSQL migrations across branches and points to the statements that collide. Run it in a browser, open a standalone HTML file offline or use the CLI in a pull request. Your SQL stays on your machine.
+Migration Checker compares PostgreSQL migrations across branches and points to the statements that collide. Run the CLI locally or add it to a pull request workflow. Your SQL stays on your machine.
 
-*In private development.*
+[Try the example](https://github.com/DevToolMill/migration-checker#try-it-with-nodejs-24) · [Contribute](https://github.com/DevToolMill/migration-checker/blob/main/CONTRIBUTING.md)
